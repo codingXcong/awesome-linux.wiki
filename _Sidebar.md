@@ -1,6 +1,6 @@
 ## 文本
 
-* [vi编辑器](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* [vi编辑器](https://github.com/codingXcong/awesome-linux/wiki/%E5%B8%B8%E7%94%A8%E6%8C%87%E4%BB%A4)
     * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
     * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
 * [API Reference](http://onevcat.github.io/Kingfisher/)
